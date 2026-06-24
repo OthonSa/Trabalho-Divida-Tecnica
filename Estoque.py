@@ -10,7 +10,9 @@ SENHA_ADMIN = os.getenv("SENHA_ADMIN", "1234") # senha do admin, com fallback pa
 produtos = []
 
 # funcao que adiciona produto
-def add ( n , p , q , hist = []):
+def add ( n , p , q , hist = None):
+    if hist is None:
+        hist = []
     produtos . append ({ "nome" : n , "preco" : p , "qtd" : q })
     hist . append ( n )
     print ( "Produto adicionado!" )
