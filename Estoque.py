@@ -4,7 +4,8 @@
 
 import datetime
 
-SENHA_ADMIN = "1234" # senha do admin
+import os
+SENHA_ADMIN = os.getenv("SENHA_ADMIN", "1234") # senha do admin, com fallback para "1234" se a variavel de ambiente nao for definida
 
 produtos = []
 
